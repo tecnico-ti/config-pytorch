@@ -1,0 +1,5 @@
+{
+    "nvidia": "https://download.pytorch.org/whl/cu126",
+    "amd": "https://download.pytorch.org/whl/rocm6.3",
+    "cpu": "https://download.pytorch.org/whl/cpu"
+}
